@@ -1,32 +1,22 @@
-### Hello World
+# Hey, I’m Adam Schaal
 
-I'm Adam, happy to have you stop by.  I do security at [Pixee AI](https://www.pixee.ai/). Formally, I led a Product Security team at AWS Security, which covered several of the major AWS products that I'm sure you use.  However, I started my career as a developer so I have a deep passion for code and helping people learn how to write code securely. 
+I started out writing software. Now I build tools that help developers ship it securely. I’m a Distinguished Engineer at [Pixee](https://www.pixee.ai/). Before that, I started and led SHINE at AWS to make security work at scale without slowing developers down.
 
-### Projects
+> [!NOTE]
+> **The bet I’m making:** Developers shouldn’t have to stop building to get security right. Put the fix where they already work, and show them why it works.
 
-##### [RedCTF](https://github.com/redctf)
-A CTF Framework created to specifically tailored to CTF creators and users.  Currently finishing dynamic, user-isloated challenge deployment.  This CTF Framework has been used in large corporations and infosec conferences.
+## What I’m building
 
+- **Security that fixes things.** Less time sorting through findings, more time getting to the change a developer can actually ship.
+- **AI that earns its place in the workflow.** I’m interested in where agents can do useful work, how we test that work, and when simpler automation wins.
+- **Places for people to learn by doing.** I co-founded [Kernelcon](https://kernelcon.org/) and help out with [DC402](https://dc402.org/), Omaha’s security community.
 
-##### [Resume from Code](https://offsec.sh)
-Tired of trying to get your grids to line up perfectly when creating a nice looking resume?  Check this project out!  It walks you through the basic steps to create your own resume from code.  It even gives you some starter code to build off of.
+## A few things to explore
 
+| If you’re interested in… | Start here |
+| --- | --- |
+| Scaling application security | [From Guardrails to Autopilot](https://www.pixee.ai/blog/from-guardrails-to-autopilot) |
+| Testing AI systems | [The LLM Top 10 Is Not a Test Plan](https://owaspglobalappsecusa2026.sched.com/event/2WB9W/the-llm-top-10-is-not-a-test-plan) · OWASP Global AppSec USA |
+| Building a résumé like a developer | [Resume from Code](https://offsec.sh) |
 
-### Contacts
-Don't hesitate to reach out, I work hard to try to help/assist/mentor all who get in touch.
-
-[<img height="16" src='https://raw.githubusercontent.com/johan/svg-cleanups/master/logos/twitter.svg' />](https://twitter.com/clevernyyyy) · x · [@clevernyyyy](https://x.com/clevernyyyy)
-
-[<img height="16" src='https://cdn-icons-png.flaticon.com/512/718/718110.png' />](https://adamschaal.com) · website · [adamschaal.com](https://adamschaal.com)
-
-[<img height="16" src='https://cdn-icons-png.flaticon.com/512/2666/2666421.png' />](https://offsec.sh) · resume · [offsec.sh](https://offsec.sh)
-
-
-
-
-![Profile views counter](https://komarev.com/ghpvc/?username=clevernyyyy&&style=flat-square)
-
-
-<!-- ripped from skip, https://github.com/f8al, good shit -->
-<!-- ![Clevernyyyy's GitHub stats](https://github-readme-stats.vercel.app/api?username=clevernyyyy&show_icons=true&theme=tokyonight)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=clevernyyyy&layout=compact&exclude_repo=duckuino.js)](https://github.com/anuraghazra/github-readme-stats) -->
+[Website](https://adamschaal.com) · [![X: @clevernyyyy](https://img.shields.io/badge/%40clevernyyyy-111111?logo=x&logoColor=white)](https://x.com/clevernyyyy)
